@@ -57,13 +57,9 @@ project:
     - Open-source
     - Inversion
     - PDE constrained optimization
-site:
-  template: article-theme
-  actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
+  downloads:
     - title: slides
       url: Heagy-ICCOPT.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
